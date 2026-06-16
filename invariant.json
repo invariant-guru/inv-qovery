@@ -1,0 +1,170 @@
+{
+  "name": "qovery",
+  "version": "1.157.6",
+  "description": "One skill per Qovery CLI command, plus a safety-first agent for driving Qovery from the terminal.",
+  "license": "MIT",
+  "items": {
+    "agents": [
+      {
+        "name": "qovery-agent",
+        "description": "Drives the Qovery CLI; read-only by default, refuses destructive commands unless explicitly authorized."
+      }
+    ],
+    "skills": [
+      {
+        "name": "qovery-api",
+        "description": "Make an authenticated HTTP request to the Qovery API."
+      },
+      {
+        "name": "qovery-application",
+        "description": "Manage applications."
+      },
+      {
+        "name": "qovery-audit-log",
+        "description": "Interact with audit logs."
+      },
+      {
+        "name": "qovery-auth",
+        "description": "Log in to Qovery."
+      },
+      {
+        "name": "qovery-cluster",
+        "description": "Manage clusters."
+      },
+      {
+        "name": "qovery-completion",
+        "description": "Generate the shell autocompletion script for qovery."
+      },
+      {
+        "name": "qovery-console",
+        "description": "Open a service in the Qovery Console in your browser."
+      },
+      {
+        "name": "qovery-container",
+        "description": "Manage containers."
+      },
+      {
+        "name": "qovery-context",
+        "description": "Manage the CLI context (current org/project/environment)."
+      },
+      {
+        "name": "qovery-cronjob",
+        "description": "Manage cronjobs."
+      },
+      {
+        "name": "qovery-database",
+        "description": "Manage databases."
+      },
+      {
+        "name": "qovery-demo",
+        "description": "Try Qovery on your local machine (local k3s cluster)."
+      },
+      {
+        "name": "qovery-enterprise-connection",
+        "description": "Manage enterprise connections."
+      },
+      {
+        "name": "qovery-env",
+        "description": "Manage environment variables and secrets."
+      },
+      {
+        "name": "qovery-environment",
+        "description": "Manage environments."
+      },
+      {
+        "name": "qovery-helm",
+        "description": "Manage helm services."
+      },
+      {
+        "name": "qovery-lifecycle",
+        "description": "Manage lifecycle jobs."
+      },
+      {
+        "name": "qovery-list-commands",
+        "description": "List all available commands with descriptions, aliases, args, and flags."
+      },
+      {
+        "name": "qovery-list-pods",
+        "description": "List the pods of a service."
+      },
+      {
+        "name": "qovery-log",
+        "description": "Print application logs."
+      },
+      {
+        "name": "qovery-port-forward",
+        "description": "Port-forward a local port to an application container."
+      },
+      {
+        "name": "qovery-project",
+        "description": "Manage projects."
+      },
+      {
+        "name": "qovery-service",
+        "description": "Manage services (application, container, database, job, or helm)."
+      },
+      {
+        "name": "qovery-shell",
+        "description": "Open a shell into an application container."
+      },
+      {
+        "name": "qovery-status",
+        "description": "Print the status of a service."
+      },
+      {
+        "name": "qovery-terraform",
+        "description": "Manage terraform services."
+      },
+      {
+        "name": "qovery-token",
+        "description": "Generate an API token."
+      },
+      {
+        "name": "qovery-upgrade",
+        "description": "Upgrade the Qovery CLI binary."
+      },
+      {
+        "name": "qovery-version",
+        "description": "Print the installed Qovery CLI version."
+      },
+      {
+        "name": "qovery-webhook",
+        "description": "Manage webhooks."
+      }
+    ],
+    "instructions": [
+      {
+        "name": "qovery-cli",
+        "description": "Index of every Qovery skill and the agent, with the CLI safety contract embedded in context."
+      }
+    ]
+  },
+  "targets": [
+    "claude"
+  ],
+  "packages": {
+    "@invariant.guru/package": {
+      "name": "@invariant.guru/package",
+      "version": "1.1.0",
+      "source": "github",
+      "sourceUrl": "github:invariant-guru/inv-package"
+    }
+  },
+  "active": [
+    {
+      "package": "@invariant.guru/package",
+      "type": "agents",
+      "item": "package-creator"
+    },
+    {
+      "package": "@invariant.guru/package",
+      "type": "skills",
+      "item": "create-package"
+    },
+    {
+      "package": "@invariant.guru/package",
+      "type": "instructions",
+      "item": "package-creation"
+    }
+  ]
+}
